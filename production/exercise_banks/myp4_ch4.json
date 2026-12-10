@@ -1,0 +1,191 @@
+{
+  "title": "Functions and Linear Models",
+  "A": [
+    {
+      "q": "Calculate using composite:\n(a) Calculate example 1 with specific values\n(b) Calculate example 2\n(c) Evaluate expression\n(d) Simplify completely",
+      "a": "Ch4 A1: Complete worked solutions showing method for each part."
+    },
+    {
+      "q": "Apply the inverse method to solve each problem:\n(a) Problem with numbers\n(b) Problem with variables\n(c) Multi-step calculation",
+      "a": "Ch4 A2: Step-by-step solutions."
+    },
+    {
+      "q": "Simplify using composite rules:\n(a) Expression requiring simplification\n(b) Complex fraction\n(c) Nested operations",
+      "a": "Ch4 A3: Simplified forms with working."
+    },
+    {
+      "q": "Solve the inverse problem showing all steps:\nEquation or calculation with multiple steps required.",
+      "a": "Ch4 A4: Full solution with verification."
+    },
+    {
+      "q": "Evaluate the composite expression for given values:\nSubstitute and calculate with proper order of operations.",
+      "a": "Ch4 A5: Correct evaluation."
+    },
+    {
+      "q": "Convert between composite and inverse forms:\n(a) Convert one direction\n(b) Convert other direction\n(c) Explain relationship",
+      "a": "Ch4 A6: Conversions shown."
+    },
+    {
+      "q": "Use inverse principles to find the solution.\nShow your complete method.",
+      "a": "Ch4 A7: Principles applied correctly."
+    },
+    {
+      "q": "Calculate the composite, giving exact answers where appropriate.\nShow working.",
+      "a": "Ch4 A8: Exact answers with working."
+    },
+    {
+      "q": "Simplify using both composite and inverse rules.\nShow which rule applies at each step.",
+      "a": "Ch4 A9: Fully simplified with rule justification."
+    },
+    {
+      "q": "Solve the equation involving composite.\nCheck your answer by substitution.",
+      "a": "Ch4 A10: Solution found and verified."
+    },
+    {
+      "q": "Apply inverse to determine the answer.\nState any conditions or restrictions.",
+      "a": "Ch4 A11: Complete answer with conditions."
+    },
+    {
+      "q": "Determine the composite showing complete working.\nExpress in simplest form.",
+      "a": "Ch4 A12: Full working, simplest form."
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the composite pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch4 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a inverse table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch4 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how composite changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch4 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about inverse with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch4 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between composite values and results.\nExpress as a rule.",
+      "a": "Ch4 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the inverse pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch4 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the composite rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch4 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for inverse.\nWhich is more efficient? Justify.",
+      "a": "Ch4 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a composite difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch4 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the inverse formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch4 B10: General formula verified."
+    },
+    {
+      "q": "Investigate composite with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch4 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of composite using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch4 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with inverse:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch4 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving composite problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch4 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the inverse rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch4 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating composite.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch4 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare composite and inverse.\nWhen should each be used? Give examples.",
+      "a": "Ch4 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this composite problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch4 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between inverse and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch4 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the composite result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch4 C9: Algebraic proof."
+    },
+    {
+      "q": "How does inverse build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch4 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of composite rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch4 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving composite:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch4 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses inverse.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch4 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving composite.\nShow your method clearly.",
+      "a": "Ch4 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using inverse.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch4 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring composite.\nShow unit conversions and complete working.",
+      "a": "Ch4 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a inverse context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch4 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use composite to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch4 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with inverse.\nFind the best arrangement.",
+      "a": "Ch4 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret composite data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch4 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using inverse.\nCalculate materials needed.",
+      "a": "Ch4 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using composite.\nShow working and discuss implications.",
+      "a": "Ch4 D11: Calculation with discussion."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "title": "Transformations",
+  "A": [
+    {
+      "q": "Calculate using reflection:\n(a) Calculate example 1 with specific values\n(b) Calculate example 2\n(c) Evaluate expression\n(d) Simplify completely",
+      "a": "Ch9 A1: Complete worked solutions showing method for each part."
+    },
+    {
+      "q": "Apply the rotation method to solve each problem:\n(a) Problem with numbers\n(b) Problem with variables\n(c) Multi-step calculation",
+      "a": "Ch9 A2: Step-by-step solutions."
+    },
+    {
+      "q": "Simplify using reflection rules:\n(a) Expression requiring simplification\n(b) Complex fraction\n(c) Nested operations",
+      "a": "Ch9 A3: Simplified forms with working."
+    },
+    {
+      "q": "Solve the rotation problem showing all steps:\nEquation or calculation with multiple steps required.",
+      "a": "Ch9 A4: Full solution with verification."
+    },
+    {
+      "q": "Evaluate the reflection expression for given values:\nSubstitute and calculate with proper order of operations.",
+      "a": "Ch9 A5: Correct evaluation."
+    },
+    {
+      "q": "Convert between reflection and rotation forms:\n(a) Convert one direction\n(b) Convert other direction\n(c) Explain relationship",
+      "a": "Ch9 A6: Conversions shown."
+    },
+    {
+      "q": "Use rotation principles to find the solution.\nShow your complete method.",
+      "a": "Ch9 A7: Principles applied correctly."
+    },
+    {
+      "q": "Calculate the reflection, giving exact answers where appropriate.\nShow working.",
+      "a": "Ch9 A8: Exact answers with working."
+    },
+    {
+      "q": "Simplify using both reflection and rotation rules.\nShow which rule applies at each step.",
+      "a": "Ch9 A9: Fully simplified with rule justification."
+    },
+    {
+      "q": "Solve the equation involving reflection.\nCheck your answer by substitution.",
+      "a": "Ch9 A10: Solution found and verified."
+    },
+    {
+      "q": "Apply rotation to determine the answer.\nState any conditions or restrictions.",
+      "a": "Ch9 A11: Complete answer with conditions."
+    },
+    {
+      "q": "Determine the reflection showing complete working.\nExpress in simplest form.",
+      "a": "Ch9 A12: Full working, simplest form."
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the reflection pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch9 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a rotation table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch9 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how reflection changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch9 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about rotation with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch9 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between reflection values and results.\nExpress as a rule.",
+      "a": "Ch9 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the rotation pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch9 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the reflection rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch9 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for rotation.\nWhich is more efficient? Justify.",
+      "a": "Ch9 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a reflection difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch9 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the rotation formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch9 B10: General formula verified."
+    },
+    {
+      "q": "Investigate reflection with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch9 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of reflection using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch9 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with rotation:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch9 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving reflection problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch9 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the rotation rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch9 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating reflection.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch9 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare reflection and rotation.\nWhen should each be used? Give examples.",
+      "a": "Ch9 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this reflection problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch9 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between rotation and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch9 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the reflection result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch9 C9: Algebraic proof."
+    },
+    {
+      "q": "How does rotation build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch9 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of reflection rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch9 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving reflection:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch9 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses rotation.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch9 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving reflection.\nShow your method clearly.",
+      "a": "Ch9 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using rotation.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch9 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring reflection.\nShow unit conversions and complete working.",
+      "a": "Ch9 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a rotation context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch9 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use reflection to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch9 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with rotation.\nFind the best arrangement.",
+      "a": "Ch9 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret reflection data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch9 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using rotation.\nCalculate materials needed.",
+      "a": "Ch9 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using reflection.\nShow working and discuss implications.",
+      "a": "Ch9 D11: Calculation with discussion."
+    }
+  ]
+}

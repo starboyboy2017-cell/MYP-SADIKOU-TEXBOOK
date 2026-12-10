@@ -1,0 +1,191 @@
+{
+  "title": "Statistics",
+  "A": [
+    {
+      "q": "Calculate using histograms:\n(a) Calculate example 1 with specific values\n(b) Calculate example 2\n(c) Evaluate expression\n(d) Simplify completely",
+      "a": "Ch12 A1: Complete worked solutions showing method for each part."
+    },
+    {
+      "q": "Apply the cumulative frequency method to solve each problem:\n(a) Problem with numbers\n(b) Problem with variables\n(c) Multi-step calculation",
+      "a": "Ch12 A2: Step-by-step solutions."
+    },
+    {
+      "q": "Simplify using histograms rules:\n(a) Expression requiring simplification\n(b) Complex fraction\n(c) Nested operations",
+      "a": "Ch12 A3: Simplified forms with working."
+    },
+    {
+      "q": "Solve the cumulative frequency problem showing all steps:\nEquation or calculation with multiple steps required.",
+      "a": "Ch12 A4: Full solution with verification."
+    },
+    {
+      "q": "Evaluate the histograms expression for given values:\nSubstitute and calculate with proper order of operations.",
+      "a": "Ch12 A5: Correct evaluation."
+    },
+    {
+      "q": "Convert between histograms and cumulative frequency forms:\n(a) Convert one direction\n(b) Convert other direction\n(c) Explain relationship",
+      "a": "Ch12 A6: Conversions shown."
+    },
+    {
+      "q": "Use cumulative frequency principles to find the solution.\nShow your complete method.",
+      "a": "Ch12 A7: Principles applied correctly."
+    },
+    {
+      "q": "Calculate the histograms, giving exact answers where appropriate.\nShow working.",
+      "a": "Ch12 A8: Exact answers with working."
+    },
+    {
+      "q": "Simplify using both histograms and cumulative frequency rules.\nShow which rule applies at each step.",
+      "a": "Ch12 A9: Fully simplified with rule justification."
+    },
+    {
+      "q": "Solve the equation involving histograms.\nCheck your answer by substitution.",
+      "a": "Ch12 A10: Solution found and verified."
+    },
+    {
+      "q": "Apply cumulative frequency to determine the answer.\nState any conditions or restrictions.",
+      "a": "Ch12 A11: Complete answer with conditions."
+    },
+    {
+      "q": "Determine the histograms showing complete working.\nExpress in simplest form.",
+      "a": "Ch12 A12: Full working, simplest form."
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the histograms pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch12 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a cumulative frequency table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch12 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how histograms changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch12 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about cumulative frequency with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch12 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between histograms values and results.\nExpress as a rule.",
+      "a": "Ch12 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the cumulative frequency pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch12 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the histograms rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch12 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for cumulative frequency.\nWhich is more efficient? Justify.",
+      "a": "Ch12 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a histograms difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch12 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the cumulative frequency formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch12 B10: General formula verified."
+    },
+    {
+      "q": "Investigate histograms with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch12 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of histograms using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch12 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with cumulative frequency:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch12 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving histograms problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch12 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the cumulative frequency rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch12 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating histograms.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch12 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare histograms and cumulative frequency.\nWhen should each be used? Give examples.",
+      "a": "Ch12 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this histograms problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch12 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between cumulative frequency and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch12 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the histograms result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch12 C9: Algebraic proof."
+    },
+    {
+      "q": "How does cumulative frequency build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch12 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of histograms rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch12 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving histograms:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch12 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses cumulative frequency.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch12 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving histograms.\nShow your method clearly.",
+      "a": "Ch12 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using cumulative frequency.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch12 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring histograms.\nShow unit conversions and complete working.",
+      "a": "Ch12 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a cumulative frequency context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch12 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use histograms to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch12 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with cumulative frequency.\nFind the best arrangement.",
+      "a": "Ch12 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret histograms data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch12 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using cumulative frequency.\nCalculate materials needed.",
+      "a": "Ch12 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using histograms.\nShow working and discuss implications.",
+      "a": "Ch12 D11: Calculation with discussion."
+    }
+  ]
+}

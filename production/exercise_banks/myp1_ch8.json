@@ -1,0 +1,191 @@
+{
+  "title": "sets",
+  "A": [
+    {
+      "q": "Calculate using Venn diagrams:\n(a) Calculate example 1 with specific values\n(b) Calculate example 2\n(c) Evaluate expression\n(d) Simplify completely",
+      "a": "Ch8 A1: Complete worked solutions showing method for each part."
+    },
+    {
+      "q": "Apply the classification method to solve each problem:\n(a) Problem with numbers\n(b) Problem with variables\n(c) Multi-step calculation",
+      "a": "Ch8 A2: Step-by-step solutions."
+    },
+    {
+      "q": "Simplify using Venn diagrams rules:\n(a) Expression requiring simplification\n(b) Complex fraction\n(c) Nested operations",
+      "a": "Ch8 A3: Simplified forms with working."
+    },
+    {
+      "q": "Solve the classification problem showing all steps:\nEquation or calculation with multiple steps required.",
+      "a": "Ch8 A4: Full solution with verification."
+    },
+    {
+      "q": "Evaluate the Venn diagrams expression for given values:\nSubstitute and calculate with proper order of operations.",
+      "a": "Ch8 A5: Correct evaluation."
+    },
+    {
+      "q": "Convert between Venn diagrams and classification forms:\n(a) Convert one direction\n(b) Convert other direction\n(c) Explain relationship",
+      "a": "Ch8 A6: Conversions shown."
+    },
+    {
+      "q": "Use classification principles to find the solution.\nShow your complete method.",
+      "a": "Ch8 A7: Principles applied correctly."
+    },
+    {
+      "q": "Calculate the Venn diagrams, giving exact answers where appropriate.\nShow working.",
+      "a": "Ch8 A8: Exact answers with working."
+    },
+    {
+      "q": "Simplify using both Venn diagrams and classification rules.\nShow which rule applies at each step.",
+      "a": "Ch8 A9: Fully simplified with rule justification."
+    },
+    {
+      "q": "Solve the equation involving Venn diagrams.\nCheck your answer by substitution.",
+      "a": "Ch8 A10: Solution found and verified."
+    },
+    {
+      "q": "Apply classification to determine the answer.\nState any conditions or restrictions.",
+      "a": "Ch8 A11: Complete answer with conditions."
+    },
+    {
+      "q": "Determine the Venn diagrams showing complete working.\nExpress in simplest form.",
+      "a": "Ch8 A12: Full working, simplest form."
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the Venn diagrams pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch8 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a classification table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch8 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how Venn diagrams changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch8 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about classification with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch8 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between Venn diagrams values and results.\nExpress as a rule.",
+      "a": "Ch8 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the classification pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch8 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the Venn diagrams rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch8 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for classification.\nWhich is more efficient? Justify.",
+      "a": "Ch8 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a Venn diagrams difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch8 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the classification formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch8 B10: General formula verified."
+    },
+    {
+      "q": "Investigate Venn diagrams with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch8 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of Venn diagrams using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch8 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with classification:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch8 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving Venn diagrams problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch8 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the classification rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch8 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating Venn diagrams.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch8 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare Venn diagrams and classification.\nWhen should each be used? Give examples.",
+      "a": "Ch8 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this Venn diagrams problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch8 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between classification and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch8 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the Venn diagrams result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch8 C9: Algebraic proof."
+    },
+    {
+      "q": "How does classification build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch8 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of Venn diagrams rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch8 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving Venn diagrams:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch8 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses classification.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch8 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving Venn diagrams.\nShow your method clearly.",
+      "a": "Ch8 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using classification.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch8 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring Venn diagrams.\nShow unit conversions and complete working.",
+      "a": "Ch8 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a classification context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch8 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use Venn diagrams to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch8 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with classification.\nFind the best arrangement.",
+      "a": "Ch8 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret Venn diagrams data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch8 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using classification.\nCalculate materials needed.",
+      "a": "Ch8 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using Venn diagrams.\nShow working and discuss implications.",
+      "a": "Ch8 D11: Calculation with discussion."
+    }
+  ]
+}

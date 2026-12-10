@@ -1,0 +1,191 @@
+{
+  "title": "Exponentials and Logs",
+  "A": [
+    {
+      "q": "Calculate using log rules:\n(a) Calculate example 1 with specific values\n(b) Calculate example 2\n(c) Evaluate expression\n(d) Simplify completely",
+      "a": "Ch3 A1: Complete worked solutions showing method for each part."
+    },
+    {
+      "q": "Apply the growth models method to solve each problem:\n(a) Problem with numbers\n(b) Problem with variables\n(c) Multi-step calculation",
+      "a": "Ch3 A2: Step-by-step solutions."
+    },
+    {
+      "q": "Simplify using log rules rules:\n(a) Expression requiring simplification\n(b) Complex fraction\n(c) Nested operations",
+      "a": "Ch3 A3: Simplified forms with working."
+    },
+    {
+      "q": "Solve the growth models problem showing all steps:\nEquation or calculation with multiple steps required.",
+      "a": "Ch3 A4: Full solution with verification."
+    },
+    {
+      "q": "Evaluate the log rules expression for given values:\nSubstitute and calculate with proper order of operations.",
+      "a": "Ch3 A5: Correct evaluation."
+    },
+    {
+      "q": "Convert between log rules and growth models forms:\n(a) Convert one direction\n(b) Convert other direction\n(c) Explain relationship",
+      "a": "Ch3 A6: Conversions shown."
+    },
+    {
+      "q": "Use growth models principles to find the solution.\nShow your complete method.",
+      "a": "Ch3 A7: Principles applied correctly."
+    },
+    {
+      "q": "Calculate the log rules, giving exact answers where appropriate.\nShow working.",
+      "a": "Ch3 A8: Exact answers with working."
+    },
+    {
+      "q": "Simplify using both log rules and growth models rules.\nShow which rule applies at each step.",
+      "a": "Ch3 A9: Fully simplified with rule justification."
+    },
+    {
+      "q": "Solve the equation involving log rules.\nCheck your answer by substitution.",
+      "a": "Ch3 A10: Solution found and verified."
+    },
+    {
+      "q": "Apply growth models to determine the answer.\nState any conditions or restrictions.",
+      "a": "Ch3 A11: Complete answer with conditions."
+    },
+    {
+      "q": "Determine the log rules showing complete working.\nExpress in simplest form.",
+      "a": "Ch3 A12: Full working, simplest form."
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the log rules pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch3 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a growth models table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch3 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how log rules changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch3 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about growth models with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch3 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between log rules values and results.\nExpress as a rule.",
+      "a": "Ch3 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the growth models pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch3 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the log rules rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch3 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for growth models.\nWhich is more efficient? Justify.",
+      "a": "Ch3 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a log rules difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch3 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the growth models formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch3 B10: General formula verified."
+    },
+    {
+      "q": "Investigate log rules with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch3 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of log rules using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch3 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with growth models:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch3 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving log rules problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch3 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the growth models rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch3 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating log rules.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch3 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare log rules and growth models.\nWhen should each be used? Give examples.",
+      "a": "Ch3 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this log rules problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch3 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between growth models and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch3 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the log rules result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch3 C9: Algebraic proof."
+    },
+    {
+      "q": "How does growth models build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch3 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of log rules rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch3 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving log rules:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch3 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses growth models.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch3 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving log rules.\nShow your method clearly.",
+      "a": "Ch3 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using growth models.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch3 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring log rules.\nShow unit conversions and complete working.",
+      "a": "Ch3 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a growth models context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch3 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use log rules to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch3 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with growth models.\nFind the best arrangement.",
+      "a": "Ch3 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret log rules data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch3 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using growth models.\nCalculate materials needed.",
+      "a": "Ch3 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using log rules.\nShow working and discuss implications.",
+      "a": "Ch3 D11: Calculation with discussion."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "title": "3D solids",
+  "A": [
+    {
+      "q": "Calculate using composite shapes:\n(a) Calculate example 1 with specific values\n(b) Calculate example 2\n(c) Evaluate expression\n(d) Simplify completely",
+      "a": "Ch8 A1: Complete worked solutions showing method for each part."
+    },
+    {
+      "q": "Apply the surface area method to solve each problem:\n(a) Problem with numbers\n(b) Problem with variables\n(c) Multi-step calculation",
+      "a": "Ch8 A2: Step-by-step solutions."
+    },
+    {
+      "q": "Simplify using composite shapes rules:\n(a) Expression requiring simplification\n(b) Complex fraction\n(c) Nested operations",
+      "a": "Ch8 A3: Simplified forms with working."
+    },
+    {
+      "q": "Solve the surface area problem showing all steps:\nEquation or calculation with multiple steps required.",
+      "a": "Ch8 A4: Full solution with verification."
+    },
+    {
+      "q": "Evaluate the composite shapes expression for given values:\nSubstitute and calculate with proper order of operations.",
+      "a": "Ch8 A5: Correct evaluation."
+    },
+    {
+      "q": "Convert between composite shapes and surface area forms:\n(a) Convert one direction\n(b) Convert other direction\n(c) Explain relationship",
+      "a": "Ch8 A6: Conversions shown."
+    },
+    {
+      "q": "Use surface area principles to find the solution.\nShow your complete method.",
+      "a": "Ch8 A7: Principles applied correctly."
+    },
+    {
+      "q": "Calculate the composite shapes, giving exact answers where appropriate.\nShow working.",
+      "a": "Ch8 A8: Exact answers with working."
+    },
+    {
+      "q": "Simplify using both composite shapes and surface area rules.\nShow which rule applies at each step.",
+      "a": "Ch8 A9: Fully simplified with rule justification."
+    },
+    {
+      "q": "Solve the equation involving composite shapes.\nCheck your answer by substitution.",
+      "a": "Ch8 A10: Solution found and verified."
+    },
+    {
+      "q": "Apply surface area to determine the answer.\nState any conditions or restrictions.",
+      "a": "Ch8 A11: Complete answer with conditions."
+    },
+    {
+      "q": "Determine the composite shapes showing complete working.\nExpress in simplest form.",
+      "a": "Ch8 A12: Full working, simplest form."
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the composite shapes pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch8 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a surface area table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch8 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how composite shapes changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch8 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about surface area with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch8 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between composite shapes values and results.\nExpress as a rule.",
+      "a": "Ch8 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the surface area pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch8 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the composite shapes rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch8 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for surface area.\nWhich is more efficient? Justify.",
+      "a": "Ch8 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a composite shapes difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch8 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the surface area formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch8 B10: General formula verified."
+    },
+    {
+      "q": "Investigate composite shapes with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch8 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of composite shapes using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch8 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with surface area:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch8 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving composite shapes problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch8 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the surface area rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch8 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating composite shapes.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch8 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare composite shapes and surface area.\nWhen should each be used? Give examples.",
+      "a": "Ch8 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this composite shapes problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch8 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between surface area and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch8 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the composite shapes result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch8 C9: Algebraic proof."
+    },
+    {
+      "q": "How does surface area build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch8 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of composite shapes rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch8 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving composite shapes:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch8 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses surface area.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch8 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving composite shapes.\nShow your method clearly.",
+      "a": "Ch8 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using surface area.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch8 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring composite shapes.\nShow unit conversions and complete working.",
+      "a": "Ch8 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a surface area context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch8 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use composite shapes to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch8 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with surface area.\nFind the best arrangement.",
+      "a": "Ch8 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret composite shapes data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch8 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using surface area.\nCalculate materials needed.",
+      "a": "Ch8 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using composite shapes.\nShow working and discuss implications.",
+      "a": "Ch8 D11: Calculation with discussion."
+    }
+  ]
+}

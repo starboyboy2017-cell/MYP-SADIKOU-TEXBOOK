@@ -1,0 +1,191 @@
+{
+  "title": "percentages",
+  "A": [
+    {
+      "q": "Calculate: (a) 25% of $480 (b) 15% of 240 (c) 8% of $1,250",
+      "a": "(a) $120 (b) 36 (c) $100"
+    },
+    {
+      "q": "A shirt costs $80. Sale reduces price by 20%. New price?",
+      "a": "$64"
+    },
+    {
+      "q": "In a class of 30 students, 18 are girls. What percentage are girls?",
+      "a": "60%"
+    },
+    {
+      "q": "A test score is 45/60. What is this as a percentage?",
+      "a": "75%"
+    },
+    {
+      "q": "Sales tax is 10%. An item costs $50 before tax. Total cost?",
+      "a": "$55"
+    },
+    {
+      "q": "A population increases from 200 to 250. What is the percentage increase?",
+      "a": "25%"
+    },
+    {
+      "q": "Find 12.5% of 960.",
+      "a": "120"
+    },
+    {
+      "q": "A bank offers 5% annual interest. You deposit $200 for 1 year. Amount after interest?",
+      "a": "$210"
+    },
+    {
+      "q": "The price of a laptop was $1,200. It increases by 8%. New price?",
+      "a": "$1,296"
+    },
+    {
+      "q": "In a survey, 45 out of 60 people prefer tea. What percentage?",
+      "a": "75%"
+    },
+    {
+      "q": "A restaurant bill is $75. Add 15% tip. Total?",
+      "a": "$86.25"
+    },
+    {
+      "q": "Shares increase from $40 to $46. Percentage increase?",
+      "a": "15%"
+    }
+  ],
+  "B": [
+    {
+      "q": "Investigate the discount pattern:\n(a) Extend the sequence or table to 10 terms\n(b) Describe the rule you discover\n(c) Find the general formula",
+      "a": "Ch5 B1: Pattern identified with formula."
+    },
+    {
+      "q": "Create a interest table of values for at least 6 entries.\n(a) What pattern do you observe? (b) Sketch a graph. (c) Write the formula.",
+      "a": "Ch5 B2: Table, graph, and formula."
+    },
+    {
+      "q": "Observe how discount changes when the input is doubled, tripled, etc.\nGeneralise the relationship.",
+      "a": "Ch5 B3: Generalisation stated."
+    },
+    {
+      "q": "Test the conjecture about interest with at least 4 different examples.\nDoes it always hold?",
+      "a": "Ch5 B4: Tested with multiple examples."
+    },
+    {
+      "q": "Find the relationship between discount values and results.\nExpress as a rule.",
+      "a": "Ch5 B5: Relationship expressed as rule."
+    },
+    {
+      "q": "Extend the interest pattern. Predict the 10th and 50th terms.\nShow how you found them.",
+      "a": "Ch5 B6: Predictions with method shown."
+    },
+    {
+      "q": "Does the discount rule always hold? Prove with algebra or provide a counterexample.",
+      "a": "Ch5 B7: Proof or counterexample."
+    },
+    {
+      "q": "Compare two different methods for interest.\nWhich is more efficient? Justify.",
+      "a": "Ch5 B8: Comparison with justification."
+    },
+    {
+      "q": "Build a discount difference table.\nWhat pattern emerges in the differences?",
+      "a": "Ch5 B9: Difference pattern identified."
+    },
+    {
+      "q": "Generalise the interest formula for any starting value n.\nVerify for n=1,2,3.",
+      "a": "Ch5 B10: General formula verified."
+    },
+    {
+      "q": "Investigate discount with different parameters.\nWhat stays constant? What changes?",
+      "a": "Ch5 B11: Invariants identified."
+    }
+  ],
+  "C": [
+    {
+      "q": "Explain the concept of discount using two clear worked examples.\nUse appropriate mathematical language.",
+      "a": "Ch5 C1: Clear explanation with examples."
+    },
+    {
+      "q": "A student made this error with interest:\n[Show incorrect work].\nIdentify the mistake and explain the correct method.",
+      "a": "Ch5 C2: Error identified and corrected."
+    },
+    {
+      "q": "Describe a step-by-step method for solving discount problems.\nUse a specific example to illustrate each step.",
+      "a": "Ch5 C3: Method described with example."
+    },
+    {
+      "q": "Explain why the interest rule works.\nGive mathematical justification, not just examples.",
+      "a": "Ch5 C4: Justification provided."
+    },
+    {
+      "q": "Draw and label a diagram illustrating discount.\nYour diagram must be accurate and clearly annotated.",
+      "a": "Ch5 C5: Accurate labelled diagram."
+    },
+    {
+      "q": "Compare discount and interest.\nWhen should each be used? Give examples.",
+      "a": "Ch5 C6: Comparison with use cases."
+    },
+    {
+      "q": "Justify your answer to this discount problem with complete mathematical reasoning.\nEvery step must be explained.",
+      "a": "Ch5 C7: Complete reasoning shown."
+    },
+    {
+      "q": "Explain the connection between interest and topics from earlier in the course.\nShow how understanding builds.",
+      "a": "Ch5 C8: Connections explained."
+    },
+    {
+      "q": "Prove that the discount result holds for all cases.\nUse algebraic reasoning.",
+      "a": "Ch5 C9: Algebraic proof."
+    },
+    {
+      "q": "How does interest build on what you learned in previous chapters?\nTrace the progression of ideas.",
+      "a": "Ch5 C10: Progression traced."
+    },
+    {
+      "q": "Create a clear summary of discount rules with one example for each.\nOrganise your summary logically.",
+      "a": "Ch5 C11: Organised summary with examples."
+    }
+  ],
+  "D": [
+    {
+      "q": "A real-world scenario involving discount:\nCalculate showing full working. State your answer with appropriate units.",
+      "a": "Ch5 D1: Full solution with units."
+    },
+    {
+      "q": "A practical situation uses interest.\nSet up the problem, solve, and interpret your answer in context.",
+      "a": "Ch5 D2: Applied and interpreted."
+    },
+    {
+      "q": "A travel or measurement problem involving discount.\nShow your method clearly.",
+      "a": "Ch5 D3: Method shown, answer in context."
+    },
+    {
+      "q": "A financial calculation using interest.\nShow all steps and state the practical meaning of your answer.",
+      "a": "Ch5 D4: Financial solution with interpretation."
+    },
+    {
+      "q": "A measurement problem requiring discount.\nShow unit conversions and complete working.",
+      "a": "Ch5 D5: Conversions and solution."
+    },
+    {
+      "q": "Analyse data from a interest context.\nDraw conclusions supported by your calculations.",
+      "a": "Ch5 D6: Data analysed, conclusions drawn."
+    },
+    {
+      "q": "Design problem: use discount to find the most efficient solution.\nJustify why your solution is optimal.",
+      "a": "Ch5 D7: Optimal solution justified."
+    },
+    {
+      "q": "A scheduling or allocation problem with interest.\nFind the best arrangement.",
+      "a": "Ch5 D8: Best arrangement found."
+    },
+    {
+      "q": "Interpret discount data from a real-world context.\nWhat does the data tell you?",
+      "a": "Ch5 D9: Data interpreted."
+    },
+    {
+      "q": "A construction or manufacturing scenario using interest.\nCalculate materials needed.",
+      "a": "Ch5 D10: Materials calculated."
+    },
+    {
+      "q": "An environmental or scientific calculation using discount.\nShow working and discuss implications.",
+      "a": "Ch5 D11: Calculation with discussion."
+    }
+  ]
+}
